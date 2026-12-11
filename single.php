@@ -9,6 +9,7 @@
 <div class="container mb-5 mt-3 mt-lg-5">
 	<article class="<?php echo $post->post_status; ?> post-list-item">
 		<?php 
+		/*
 		if ( has_post_thumbnail() )	{	
 		
 			$thumbnail_id = get_post_thumbnail_id( get_the_ID() );
@@ -24,6 +25,7 @@
 			}			
 		
 		}
+		*/
 		the_content();		
 		?>
 	</article>
